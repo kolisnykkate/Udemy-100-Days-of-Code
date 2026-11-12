@@ -1,7 +1,7 @@
 # import smtplib
 #
-# MY_EMAIL = "test.kolisnyk@gmail.com"
-# MY_PASSWORD = "ikvr tzfd buxj ibyd"
+# MY_EMAIL = ""
+# MY_PASSWORD = ""
 #
 #
 # with smtplib.SMTP("smtp.gmail.com", 587) as connection:
