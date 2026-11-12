@@ -13,8 +13,8 @@ import datetime as dt
 from random import randint
 import smtplib
 
-MY_EMAIL = "test.kolisnyk@gmail.com"
-MY_PASSWORD = "ikvr tzfd buxj ibyd"
+MY_EMAIL = ""
+MY_PASSWORD = ""
 
 today = dt.date.today()
 
