@@ -2,3 +2,6 @@
 .DS_Store
 
 .venv
+
+# Local password manager data
+day-30_errors,exceptions,JSON/password-manager-start/saved_data.json

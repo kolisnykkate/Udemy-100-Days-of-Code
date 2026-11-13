@@ -1,12 +1,13 @@
 import requests
 from datetime import datetime
 import smtplib
+import os
 
 MY_LAT = 21.027763
 MY_LONG = 105.834160
 
-MY_EMAIL = ""
-MY_PASSWORD = ""
+MY_EMAIL = os.environ.get("MY_EMAIL")
+MY_PASSWORD = os.environ.get("MY_PASSWORD")
 
 def is_nearby(iss_latitude, iss_longitude):
     return (iss_latitude - 5 <= MY_LAT <= iss_latitude + 5
